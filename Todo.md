@@ -1,3 +1,5 @@
-The error checking must look like this:
+# The error checking must look like this
 
 `(if (eql 200 (assoc :cod answer)) answer (error …))`
+
+# The return-* functions must be reworked
