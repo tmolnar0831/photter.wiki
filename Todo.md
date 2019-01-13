@@ -5,3 +5,5 @@
 `(if (eql 200 (assoc :cod answer)) answer (error …))`
 
 # The return-* functions must be reworked
+
+# Create a Makefile for the project
