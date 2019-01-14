@@ -16,6 +16,10 @@ Installing quicklisp for SBCL.
 
 `sbcl --load quicklisp.lisp`
 
+The API KEY for OpenWeatherMap must be put to the user config:
+
+`~/.config/openweathermap.apikey`
+
 In the REPL:
 
 `(quicklisp-quickstart:install)`
