@@ -1,4 +1,11 @@
+# Add a Readme file to the repo
+
 # Use one system in the asdf file
+
+The tmolnar0831.photter.asd will be used instead of photter.asd.
+
+`cp photter.asd photter.asd.old`
+`cp tmolnar0831.photter.asd photter.asd`
 
 # The error checking must look like this
 
