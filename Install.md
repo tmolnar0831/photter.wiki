@@ -24,6 +24,10 @@ Quicklisp should be loaded with SBCL:
 
 `(ql:add-to-init-file)`
 
+Exit from the REPL with
+
+`(exit)`
+
 # Installing the BOT
 
 `mkdir ~/common-lisp`
