@@ -41,14 +41,8 @@ The API KEY for OpenWeatherMap must be put to the user config:
 
 `git checkout git@github.com:tmolnar0831/photter.git`
 
-In the `photter.lisp` the 
-
-`(defvar *channel* "#iron-bottest-room")`
-
-must be changed to the room the BOT should join to!
-
 Run `sbcl` then in the REPL:
 
 `(ql:quickload :photter)`
 
-`(photter:main :nick "photter-bot")`
+`(photter:main :nick "photter-bot" :channel "#bottest-room")`
