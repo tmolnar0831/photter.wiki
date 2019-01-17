@@ -1,0 +1,53 @@
+# Prerequisites
+
+The installation of this BOT is done as a **non-root** user.
+
+The expected working directory is **~/common-lisp** for the followings.
+
+Currently the installation only works with a GIT checkout, and loading the packages with [quicklisp](https://www.quicklisp.org/beta/).
+
+[Steel Bank Common Lisp](http://www.sbcl.org/) is the recommended Common Lisp implementation.
+
+On Debian or Ubuntu it can be installed by the following command:
+
+`apt install sbcl`
+
+Quicklisp can be downloaded from their homepage with the following command:
+
+`curl -O https://beta.quicklisp.org/quicklisp.lisp`
+
+Load quicklisp in the SBCL REPL:
+
+`sbcl --load quicklisp.lisp`
+
+In the SBCL REPL type:
+
+`(quicklisp-quickstart:install)`
+
+Quicklisp should be loaded with the SBCL, it will set up the init file:
+
+`(ql:add-to-init-file)`
+
+Exit from the SBCL REPL:
+
+`(exit)`
+
+The API KEY for [OpenWeatherMap](https://openweathermap.org/) must be placed to the user config directory:
+
+`echo "<api key>" > ~/.config/openweathermap.apikey`
+
+# Installing the BOT
+
+`mkdir ~/common-lisp`
+
+`cd ~/common-lisp`
+
+`git checkout git@github.com:tmolnar0831/photter.git`
+
+Run `sbcl`, and then in the SBCL REPL:
+
+`(ql:quickload :photter)`
+
+`(photter:main :nick "photter-bot" :channel "#bot-room")`
+
+To stop the BOT type Ctrl + C.
