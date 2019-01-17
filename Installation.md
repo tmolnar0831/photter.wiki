@@ -36,13 +36,15 @@ The API KEY for [OpenWeatherMap](https://openweathermap.org/) must be placed to 
 
 `echo "<api key>" > ~/.config/openweathermap.apikey`
 
-# Installing the BOT
+# Installation
 
 `mkdir ~/common-lisp`
 
 `cd ~/common-lisp`
 
 `git checkout git@github.com:tmolnar0831/photter.git`
+
+# Basic usage
 
 Run `sbcl`, and then in the SBCL REPL:
 
