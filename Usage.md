@@ -15,3 +15,5 @@ It is possible to use state or province name after the city as well like
 `.weather millinocket maine`
 
 It is also possible to use multi word city names, in this case the country code or state name is **mandatory**.
+
+`.weather smiths falls ontario`
