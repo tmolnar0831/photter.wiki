@@ -21,3 +21,17 @@ It is also possible to use multi word city names, in this case the country code 
 Calling the command without any parameter will trigger the bot to look up the location data in its database for the invoking nickname if it previously set the location data with `.setlocation`.
 
 ## .setlocation
+
+Setting the location for a nickname means that the `.weather` command will look up the saved location from a database instead of from its parameters.
+
+Running this command again will update the location setting.
+
+`.setlocation budapest hu`
+
+## .getlocation
+
+This command does not accept any parameters, it returns the saved location for the invoking nickname.
+
+## .remlocation
+
+This command removes the location from the database for the invoking nick name.
