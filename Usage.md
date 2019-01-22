@@ -43,3 +43,7 @@ Echoes the BOT version in the channel.
 ## .help
 
 Echoes a useful help information in private message.
+
+# URI echo
+
+The BOT will look up the **title** of any URI pasted into the channel starting with "http". Currently it only triggers on that string so, for example (http...) will not be looked up. If the content type does not have any title, then Photter will silently ignore it.
