@@ -53,3 +53,16 @@ Run `sbcl`, and then in the SBCL REPL:
 `(photter:main :nick "photter-bot" :channel "#bot-room")`
 
 To stop the BOT type Ctrl + C.
+
+# Alternative way to start the BOT
+
+As an alternative way a `start.lisp` file can be created with the following content:
+
+```
+(ql:quickload :photter)
+(photter:main :nick "photter-bot" :channel "#bot-room")
+```
+
+Then the BOT can be started with the following command:
+
+`sbcl --load start.lisp`
