@@ -40,10 +40,6 @@ This command removes the location from the database for the invoking nick name.
 
 Echoes the BOT version in the channel.
 
-## .about
-
-Echoes the maintainer and BOT name in the channel.
-
 ## .help
 
-Echoes a not too useful help information.
+Echoes a useful help information in private message.
