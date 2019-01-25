@@ -52,6 +52,10 @@ Run `sbcl`, and then in the SBCL REPL:
 
 `(photter:main :nick "photter-bot" :channel "#bot-room")`
 
+Join to **multiple channels** at the same time:
+
+`(photter:main :nick "photter-bot" :channel (list "#bot-room1" "#bot-room2")`
+
 To stop the BOT type Ctrl + C.
 
 # Alternative way to start the BOT
