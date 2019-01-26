@@ -32,9 +32,9 @@ Exit from the SBCL REPL:
 
 `(exit)`
 
-The API KEY for [OpenWeatherMap](https://openweathermap.org/) must be placed to the user config directory:
+The API KEY for [APIXU](https://www.apixu.com) must be placed to the user config directory:
 
-`echo "<api key>" > ~/.config/openweathermap.apikey`
+`echo "<api key>" > ~/.config/apixu.apikey`
 
 # Installation
 
@@ -43,6 +43,10 @@ The API KEY for [OpenWeatherMap](https://openweathermap.org/) must be placed to 
 `cd ~/common-lisp`
 
 `git checkout git@github.com:tmolnar0831/photter.git`
+
+My CL-APIXU package is a requirement:
+
+`git checkout git@github.com:tmolnar0831/cl-apixu.git`
 
 # Basic usage
 
