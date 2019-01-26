@@ -44,7 +44,7 @@ The API KEY for [APIXU](https://www.apixu.com) must be placed to the user config
 
 `git checkout git@github.com:tmolnar0831/photter.git`
 
-My [CL-APIXU](https://github.com/tmolnar0831/cl-apixu) package is a requirement:
+My [CL-APIXU](https://github.com/tmolnar0831/cl-apixu) package is a **dependency**:
 
 `git checkout git@github.com:tmolnar0831/cl-apixu.git`
 
