@@ -69,6 +69,7 @@ As an alternative way a `start.lisp` file can be created with the following cont
 ```
 (ql:quickload :photter)
 (photter:main :nick "photter-bot" :channel "#bot-room")
+(sb-ext:quit)
 ```
 
 Then the BOT can be started with the following command:
