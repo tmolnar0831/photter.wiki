@@ -60,6 +60,10 @@ Join to **multiple channels** at the same time:
 
 `(photter:main :nick "photter-bot" :channel (list "#bot-room1" "#bot-room2")`
 
+If the bot needs to authenticate via **NickServ**:
+
+`(photter:main :nick "nick" :password "nickserv password")`
+
 To stop the BOT type Ctrl + C.
 
 # Alternative way to start the BOT
