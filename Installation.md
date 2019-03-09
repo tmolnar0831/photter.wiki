@@ -48,17 +48,17 @@ My [CL-APIXU](https://github.com/tmolnar0831/cl-apixu) package is a **dependency
 
 `git checkout git@github.com:tmolnar0831/cl-apixu.git`
 
-# Basic usage
+# Starting the bot and connecting to IRC
 
 Run `sbcl`, and then in the SBCL REPL:
 
 `(ql:quickload :photter)`
 
-`(photter:main :nick "photter-bot" :channel "#bot-room")`
+`(photter:main :nick "photter-bot" :channel "#bot-room" :password "bot-pass!")`
 
 Join to **multiple channels** at the same time:
 
-`(photter:main :nick "photter-bot" :channel (list "#bot-room1" "#bot-room2")`
+`(photter:main :nick "photter-bot" :channel (list "#bot-room1" "#bot-room2"))`
 
 If the bot needs to authenticate via **NickServ**:
 
@@ -71,6 +71,8 @@ To stop the BOT type Ctrl + C.
 As an alternative way a `start.lisp` file can be created with the following content:
 
 ```
+(ql:quickload :swank)
+(swank:create-server :dont-close t)
 (ql:quickload :photter)
 (photter:main :nick "photter-bot" :channel "#bot-room")
 (sb-ext:quit)
