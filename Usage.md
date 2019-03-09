@@ -28,7 +28,7 @@ Calling the command without any parameter will trigger the bot to look up the lo
 
 Setting the location for a nickname means that the `.weather` command will look up the saved location from a database instead of from its parameters.
 
-Running this command again will update the location setting.
+Running this command again will **update** the location setting.
 
 `.setlocation budapest, hungary`
 
